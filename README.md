@@ -5,7 +5,7 @@ I build Python apps that explain model predictions. I also work on text classifi
 
 [Email](mailto:nadimaltaf271@cukashmir.edu.in) &middot; [LinkedIn](https://linkedin.com/in/nadim-altaf) &middot; [Portfolio](https://nadim-altaf-portfolio.vercel.app) &middot; [Kaggle](https://www.kaggle.com/nadimaltaf)
 
-<img src="./profile-header.svg" width="100%" alt="Python workflow for training, evaluating and checking recall.">
+<img src="./profile-header.svg?v=portfolio1" width="100%" alt="Python workflow for training, evaluating and checking recall.">
 
 ## Selected projects
 
