@@ -1,24 +1,68 @@
-# Hi, I'm Nadim Altaf 👋
+<h1 align="center">Nadim Altaf</h1>
+<p align="center">
+  <strong>Applied AI &amp; Machine Learning</strong><br>
+  B.Tech in Computer Science &amp; Engineering &nbsp;·&nbsp; Srinagar, India
+</p>
+<p align="center">
+  <a href="https://nadim-altaf-portfolio.vercel.app"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://linkedin.com/in/nadim-altaf">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://www.kaggle.com/nadimaltaf">Kaggle</a> &nbsp; / &nbsp;
+  <a href="mailto:nadimaltaf271@cukashmir.edu.in">Email</a>
+</p>
 
-I'm a B.Tech Computer Science and Engineering student in Srinagar, India, working toward a career in **applied AI engineering**. I use Python and SQL to explore data and build machine learning models. I'm especially interested in how people can check and understand a model's predictions.
-
-[Portfolio](https://nadim-altaf-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/nadim-altaf) · [Kaggle](https://www.kaggle.com/nadimaltaf) · [Email](mailto:nadimaltaf271@cukashmir.edu.in)
+I'm a computer science student interested in how people make sense of model predictions. My projects range from analyzing customer reviews to helping students understand their digital habits.
 
 ## Selected projects
 
-| Project | What I explored |
-| --- | --- |
-| [Mindful AI](https://github.com/nadim-altaf/mindful-ai) | Helping students understand their digital habits through wellbeing insights and focus tools in Kotlin. |
-| [Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model) | Using Python to model credit risk. |
-| [Amazon review sentiment analysis](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis) | Identifying sentiment in customer reviews using text analysis. |
-| [House price prediction](https://github.com/nadim-altaf/House-Price-Prediction-System) | Estimating house prices from property features in a Jupyter notebook. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tools I use
+**[Mindful AI](https://github.com/nadim-altaf/mindful-ai)**
 
-- **Data and machine learning** · Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn
-- **Databases and development** · SQL, PostgreSQL, Git, Jupyter, VS Code
-- **Other languages** · C, C++, Java
+A student wellness app that pairs insights into digital habits with tools for staying focused.
 
-## What I'm learning next
+`Kotlin` &nbsp; `Digital wellbeing`
 
-I want to turn my models into tested APIs and build a study assistant that answers questions from course notes. The part I'm most curious about is how to check whether the page it cites actually supports its answer.
+</td>
+<td width="50%" valign="top">
+
+**[Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model)**
+
+A Python project exploring how machine learning can estimate credit risk.
+
+`Python` &nbsp; `Risk modeling`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Amazon review sentiment](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis)**
+
+An analysis of how customers express sentiment in product reviews.
+
+`Jupyter` &nbsp; `Text analysis`
+
+</td>
+<td valign="top">
+
+**[House price prediction](https://github.com/nadim-altaf/House-Price-Prediction-System)**
+
+A notebook exploring how property features can help predict home prices.
+
+`Jupyter` &nbsp; `Regression`
+
+</td>
+</tr>
+</table>
+
+## Technical toolkit
+
+**Languages** &nbsp; Python, SQL, C++, Java, C  
+**Data & ML** &nbsp; pandas, NumPy, scikit-learn, Matplotlib, Seaborn  
+**Development** &nbsp; PostgreSQL, Git, Jupyter, VS Code
+
+## Current focus
+
+I'm learning how to serve models through tested APIs. My next project is a study assistant that answers questions from lecture notes and lets students check each answer against the original page.
