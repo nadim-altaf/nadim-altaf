@@ -1,48 +1,24 @@
-<h1 align="center">Hi, I'm Nadim Altaf 👋</h1>
+# Hi, I'm Nadim Altaf 👋
 
-<p align="center">
-  B.Tech CSE Student • Data Science & ML Learner • Aspiring AI Engineer
-</p>
+I'm a B.Tech Computer Science and Engineering student in Srinagar, India, working toward a career in **applied AI engineering**. I use Python and SQL to explore data and build machine learning models. I'm especially interested in how people can check and understand a model's predictions.
 
-<p align="center">
-  <a href="mailto:nadimaltaf271@cukashmir.edu.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/nadim-altaf">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+[Portfolio](https://nadim-altaf-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/nadim-altaf) · [Kaggle](https://www.kaggle.com/nadimaltaf) · [Email](mailto:nadimaltaf271@cukashmir.edu.in)
 
----
+## Selected projects
 
-## 🚀 About Me
+| Project | What I explored |
+| --- | --- |
+| [Mindful AI](https://github.com/nadim-altaf/mindful-ai) | Helping students understand their digital habits through wellbeing insights and focus tools in Kotlin. |
+| [Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model) | Using Python to model credit risk. |
+| [Amazon review sentiment analysis](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis) | Identifying sentiment in customer reviews using text analysis. |
+| [House price prediction](https://github.com/nadim-altaf/House-Price-Prediction-System) | Estimating house prices from property features in a Jupyter notebook. |
 
-- 🎓 B.Tech in Computer Science & Engineering
-- 🤖 Interested in Data Science, Machine Learning, and AI
-- 📚 Currently improving problem-solving and project-building skills
-- 🎯 Goal: Become a skilled Data Scientist / AI-ML Engineer
+## Tools I use
 
----
+- **Data and machine learning** · Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn
+- **Databases and development** · SQL, PostgreSQL, Git, Jupyter, VS Code
+- **Other languages** · C, C++, Java
 
-## 🛠️ Tech Stack
+## What I'm learning next
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,postgres" height="40"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-2D3748?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-2D3748?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-2D3748?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Seaborn-2D3748?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-2D3748?style=flat-square"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nadim-altaf&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150"/>
-  <img src="https://streak-stats.demolab.com?user=nadim-altaf&theme=github-dark&hide_border=true" height="150"/>
-</p>
+I want to turn my models into tested APIs and build a study assistant that answers questions from course notes. The part I'm most curious about is how to check whether the page it cites actually supports its answer.
