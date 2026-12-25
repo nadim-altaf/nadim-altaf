@@ -2,20 +2,20 @@
 
 ### About
 
-I'm **Nadim Altaf**, a B.Tech Computer Science and Engineering student in Srinagar, India. I build machine learning projects and care about making predictions easier to understand.
+I'm a B.Tech Computer Science and Engineering student in Srinagar, India. I build machine learning models and explore how to explain their predictions.
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=python,postgres,sklearn,git,vscode&amp;theme=dark" width="245" alt="Python, PostgreSQL, scikit-learn, Git and VS Code">
+<img src="https://skillicons.dev/icons?i=python,postgres,sklearn,git,vscode&amp;theme=dark" width="220" alt="Python, PostgreSQL, scikit-learn, Git and VS Code">
 
-I use **pandas**, **NumPy** and **Matplotlib** for data analysis and visualization.
+pandas &middot; NumPy &middot; Matplotlib
 
 ### Projects
 
-- **[Mindful AI](https://github.com/nadim-altaf/mindful-ai)** · A Kotlin app that helps students track digital habits and stay focused.
-- **[Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model)** · Exploring credit risk with Python.
-- **[Amazon review sentiment](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis)** · Analyzing how customers feel about products.
+- **[Mindful AI](https://github.com/nadim-altaf/mindful-ai)** &middot; Digital habits and focus tools for students.
+- **[Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model)** &middot; Credit risk estimation in Python.
+- **[Amazon reviews](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis)** &middot; Sentiment analysis of customer feedback.
 
 ### Contact
 
-[Portfolio](https://nadim-altaf-portfolio.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/nadim-altaf) &nbsp; · &nbsp; [Kaggle](https://www.kaggle.com/nadimaltaf) &nbsp; · &nbsp; [Email](mailto:nadimaltaf271@cukashmir.edu.in)
+[Portfolio](https://nadim-altaf-portfolio.vercel.app) &middot; [LinkedIn](https://linkedin.com/in/nadim-altaf) &middot; [Kaggle](https://www.kaggle.com/nadimaltaf) &middot; [Email](mailto:nadimaltaf271@cukashmir.edu.in)
