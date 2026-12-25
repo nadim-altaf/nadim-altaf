@@ -1,21 +1,28 @@
-<img src="./profile-header.svg" width="100%" alt="Nadim Altaf, a computer science student in Srinagar, India, interested in applied AI and machine learning.">
+# Nadim Altaf
+**B.Tech CSE student &middot; Applied AI, machine learning and Python**
 
-### About
+I build Python apps that explain model predictions. I also work on text classification and software for student wellbeing.
 
-I'm a B.Tech Computer Science and Engineering student in Srinagar, India. I build machine learning models and explore how to explain their predictions.
+[Email](mailto:nadimaltaf271@cukashmir.edu.in) &middot; [LinkedIn](https://linkedin.com/in/nadim-altaf) &middot; [Portfolio](https://nadim-altaf-portfolio.vercel.app) &middot; [Kaggle](https://www.kaggle.com/nadimaltaf)
 
-### Tech Stack
+<img src="./profile-header.svg" width="100%" alt="Python workflow for training, evaluating and checking recall.">
 
-<img src="https://skillicons.dev/icons?i=python,postgres,sklearn,git,vscode&amp;theme=dark" width="220" alt="Python, PostgreSQL, scikit-learn, Git and VS Code">
+## Selected projects
 
-pandas &middot; NumPy &middot; Matplotlib
+**[Credit risk explorer](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model)** &middot; Python, Random Forest, Streamlit
 
-### Projects
+I calibrated the model and built an app that explains individual predictions. On 200 test cases, lowering the threshold raised recall from **48% to 83%** while precision fell from 71% to 45%.
 
-- **[Mindful AI](https://github.com/nadim-altaf/mindful-ai)** &middot; Digital habits and focus tools for students.
-- **[Credit scoring model](https://github.com/nadim-altaf/CodeAlpha_credit_scoring_model)** &middot; Credit risk estimation in Python.
-- **[Amazon reviews](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis)** &middot; Sentiment analysis of customer feedback.
+**[Amazon review sentiment](https://github.com/nadim-altaf/Amazon-Product-Review-Sentiment-Analysis)** &middot; scikit-learn, TF-IDF, linear SVM
 
-### Contact
+I tuned a classifier for positive and negative reviews and visualized which words influenced it. It reached **92.4% test accuracy** on 4,000 reviews against a 76.1% majority-class baseline.
 
-[Portfolio](https://nadim-altaf-portfolio.vercel.app) &middot; [LinkedIn](https://linkedin.com/in/nadim-altaf) &middot; [Kaggle](https://www.kaggle.com/nadimaltaf) &middot; [Email](mailto:nadimaltaf271@cukashmir.edu.in)
+**[Mindful AI](https://github.com/nadim-altaf/mindful-ai)** &middot; FastAPI, React, Kotlin
+
+Our platform helps counselors review student wellbeing surveys with consent. I added controls for what students share and automated checks for the API, web app and Android app.
+
+## Skills
+
+- **Programming & data** &middot; Python, SQL, PostgreSQL, pandas, NumPy
+- **Machine learning** &middot; scikit-learn, text classification, model calibration
+- **Applications & testing** &middot; FastAPI, Streamlit, Git, GitHub Actions
