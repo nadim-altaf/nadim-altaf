@@ -2,7 +2,12 @@
   <img src="./nadim-ai.svg" width="570" alt="Nadim Altaf | Aspiring AI Engineer focused on AI and machine learning">
 </p>
 
-<p align="center"><a href="mailto:nadimaltaf271@cukashmir.edu.in"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Envelope/Color/envelope_color.svg" width="20" height="20" valign="middle" alt="">&nbsp;Email</a> &nbsp; <a href="https://linkedin.com/in/nadim-altaf"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="20" height="20" valign="middle" alt="">&nbsp;LinkedIn</a> &nbsp; <a href="https://nadim-altaf-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20with%20meridians/Color/globe_with_meridians_color.svg" width="20" height="20" valign="middle" alt="">&nbsp;Portfolio</a> &nbsp; <a href="https://www.kaggle.com/nadimaltaf"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kaggle/kaggle-original.svg" width="20" height="20" valign="middle" alt="">&nbsp;Kaggle</a></p>
+<p align="center">
+  <a href="mailto:nadimaltaf271@cukashmir.edu.in"><img src="./assets/contact/email.svg" width="116" height="44" alt="Email"></a>
+  <a href="https://linkedin.com/in/nadim-altaf"><img src="./assets/contact/linkedin.svg" width="116" height="44" alt="LinkedIn"></a>
+  <a href="https://nadim-altaf-portfolio.vercel.app"><img src="./assets/contact/portfolio.svg" width="116" height="44" alt="Portfolio"></a>
+  <a href="https://www.kaggle.com/nadimaltaf"><img src="./assets/contact/kaggle.svg" width="116" height="44" alt="Kaggle"></a>
+</p>
 
 ### About
 
