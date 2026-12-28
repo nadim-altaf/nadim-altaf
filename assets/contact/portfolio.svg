@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="44" viewBox="0 0 116 44" role="img" aria-label="Portfolio">
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1"><stop stop-color="#1B2A40"/><stop offset="1" stop-color="#101829"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#457E84"/><stop offset="1" stop-color="#625E91"/></linearGradient>
+  </defs>
+  <rect x="2.5" y="3.5" width="111" height="37" rx="11" fill="url(#surface)" stroke="url(#edge)"/>
+  <g transform="translate(15 13) scale(.9)"><g stroke="#B8AAFF" stroke-width="1.5" fill="none"><circle cx="10" cy="10" r="8.8"/><ellipse cx="10" cy="10" rx="4" ry="8.8"/><path d="M1.2 10h17.6"/></g></g>
+  <text x="41" y="27" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#F1F6FF">Portfolio</text>
+</svg>
