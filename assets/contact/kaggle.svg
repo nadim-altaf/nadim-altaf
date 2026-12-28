@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="44" viewBox="0 0 116 44" role="img" aria-label="Kaggle">
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1"><stop stop-color="#1B2A40"/><stop offset="1" stop-color="#101829"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#457E84"/><stop offset="1" stop-color="#625E91"/></linearGradient>
+  </defs>
+  <rect x="2.5" y="3.5" width="111" height="37" rx="11" fill="url(#surface)" stroke="url(#edge)"/>
+  <g transform="translate(19 13) scale(.9)"><path fill="#20BEFF" d="M4 0h3v12l6-6h4l-6.5 6.4L17 20h-4l-5-5.8-1 1V20H4z"/></g>
+  <text x="44" y="27" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#F1F6FF">Kaggle</text>
+</svg>
