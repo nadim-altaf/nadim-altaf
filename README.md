@@ -9,26 +9,28 @@
   <a href="https://www.kaggle.com/nadimaltaf"><img src="./assets/contact/kaggle.svg" width="116" height="44" alt="Kaggle"></a>
 </p>
 
-### About
+## About me
 
-I'm a B.Tech Computer Science and Engineering student in Srinagar, India. My goal is to become an **AI engineer** who builds applications that help people understand and check model predictions.
+I'm Nadim, a B.Tech Computer Science and Engineering student in Srinagar, India. I build machine learning applications that help people see **why a model made a prediction** and decide when to question it.
 
-### Mindful AI
+## Featured project
 
-**B.Tech team prototype** &middot; [Source code](https://github.com/nadim-altaf/mindful-ai) &middot; [Demo guide](https://github.com/nadim-altaf/mindful-ai/blob/main/DEMO_SCRIPT.md)
+### Mindful AI · Student wellbeing
 
-Students can track their wellbeing and focus habits while choosing what to share with counselors. The app combines private check-ins, focus timers and a counselor dashboard.
+Students can check in privately, track focus sessions and choose what to share with a counselor.
 
-- **Machine learning** &middot; We compared three classifiers on synthetic data. SHAP shows which factors influenced a prediction. The prototype has no clinical validation.
-- **My contribution** &middot; I added consent controls and automated checks for the API, web app and Android app.
-- **Project stack** &middot; FastAPI, PostgreSQL, React, Kotlin and scikit-learn.
+- **My work** — I added consent controls and automated checks for the API, web app and Android app.
+- **Model evaluation** — Our team compared three classifiers on synthetic data and used SHAP to show which factors influenced each prediction. The prototype has no clinical validation.
 
-### Tech Stack
+[Explore the code](https://github.com/nadim-altaf/mindful-ai) · [Follow the 10-minute demo](https://github.com/nadim-altaf/mindful-ai/blob/main/DEMO_SCRIPT.md)
 
-- **Languages** &middot; Python, SQL, Java, C++
-- **ML & data libraries** &middot; scikit-learn, pandas, NumPy
-- **Tools** &middot; Git, GitHub Actions, Jupyter, VS Code
+## Tech stack
 
-### Currently Learning
+**Languages** &nbsp; `Python` `SQL` `Java` `C++`  
+**ML and data** &nbsp; `scikit-learn` `pandas` `NumPy` `SHAP`  
+**APIs and databases** &nbsp; `FastAPI` `PostgreSQL`  
+**Tools** &nbsp; `Git` `GitHub Actions` `Jupyter` `VS Code`
 
-I'm learning how to evaluate ML models and serve predictions through tested Python APIs.
+## Currently learning
+
+I'm learning how to evaluate classifiers beyond accuracy and test Python APIs that serve model predictions.
