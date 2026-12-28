@@ -1,36 +1,36 @@
 <p align="center">
-  <img src="./nadim-ai.svg" width="570" alt="Nadim Altaf | Aspiring AI Engineer focused on AI and machine learning">
+  <img src="./nadim-ai.svg" width="570" alt="Nadim Altaf · Aspiring AI Engineer · Applied AI and machine learning">
 </p>
 
 <p align="center">
-  <a href="mailto:nadimaltaf271@cukashmir.edu.in"><img src="./assets/contact/email.svg" width="116" height="44" alt="Email"></a>
-  <a href="https://linkedin.com/in/nadim-altaf"><img src="./assets/contact/linkedin.svg" width="116" height="44" alt="LinkedIn"></a>
+  <a href="mailto:nadimaltaf271@gmail.com"><img src="./assets/contact/email.svg" width="116" height="44" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/nadim-altaf"><img src="./assets/contact/linkedin.svg" width="116" height="44" alt="LinkedIn"></a>
   <a href="https://nadim-altaf-portfolio.vercel.app"><img src="./assets/contact/portfolio.svg" width="116" height="44" alt="Portfolio"></a>
   <a href="https://www.kaggle.com/nadimaltaf"><img src="./assets/contact/kaggle.svg" width="116" height="44" alt="Kaggle"></a>
 </p>
 
-## About me
+### About me
 
-I'm Nadim, a B.Tech Computer Science and Engineering student in Srinagar, India. I build machine learning applications that help people see **why a model made a prediction** and decide when to question it.
+I’m pursuing a B.Tech in Computer Science and Engineering at the **Central University of Kashmir**. I’m building a foundation in Python, machine learning and software engineering for a career in applied AI. I want to build tools that show the evidence behind their answers.
 
-## Featured project
+### Featured project · MINDFUL AI
 
-### Mindful AI · Student wellbeing
+Our final-year project helps students track their wellbeing and digital habits through check-ins, focus timers and screen time summaries. The prototype uses models trained on synthetic data to flag patterns for counselor review. I built consent controls, connected Android to the API and automated backend, web and Android checks.
 
-Students can check in privately, track focus sessions and choose what to share with a counselor.
+[Source code](https://github.com/nadim-altaf/mindful-ai) · [10-minute demo guide](https://github.com/nadim-altaf/mindful-ai/blob/main/DEMO_SCRIPT.md)
 
-- **My work** — I added consent controls and automated checks for the API, web app and Android app.
-- **Model evaluation** — Our team compared three classifiers on synthetic data and used SHAP to show which factors influenced each prediction. The prototype has no clinical validation.
+### Technical stack
 
-[Explore the code](https://github.com/nadim-altaf/mindful-ai) · [Follow the 10-minute demo](https://github.com/nadim-altaf/mindful-ai/blob/main/DEMO_SCRIPT.md)
+**Languages** &nbsp; Python · SQL  
+**Machine learning** &nbsp; scikit-learn · pandas · NumPy  
+**Web and mobile** &nbsp; FastAPI · React · Kotlin · Android  
+**Databases and tools** &nbsp; SQLite · PostgreSQL · Git · GitHub Actions
 
-## Tech stack
+### Current focus
 
-**Languages** &nbsp; `Python` `SQL` `Java` `C++`  
-**ML and data** &nbsp; `scikit-learn` `pandas` `NumPy` `SHAP`  
-**APIs and databases** &nbsp; `FastAPI` `PostgreSQL`  
-**Tools** &nbsp; `Git` `GitHub Actions` `Jupyter` `VS Code`
+I’m studying ML fundamentals, model evaluation, deep learning and NLP. I’m exploring generative AI, especially LLMs with retrieval-augmented generation (RAG) and AI agents backed by reliable APIs.
 
-## Currently learning
+### Education and certification
 
-I'm learning how to evaluate classifiers beyond accuracy and test Python APIs that serve model predictions.
+**B.Tech, Computer Science and Engineering** · Central University of Kashmir  
+**IBM Certified Data Analyst**
